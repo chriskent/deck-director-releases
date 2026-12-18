@@ -18,14 +18,17 @@ One message can name all three, in any order, separated by `;`. Leave out what y
 : The deck's name as shown in Stream Deck, or its id. Virtual Stream Deck and Stream Deck Mobile count as decks. Name the deck when you have more than one and a message must always go to the same one.
 
 **profile**
-: The profile's name as shown in Stream Deck. It must be [adopted](adopting) and made for that type of deck. Decks of different types can each have a profile with the same name: the one for the deck you named is used, or for the deck last used if you didn't name one. On one type of deck, keep names different.
+: The profile's name as shown in Stream Deck. It must be [adopted](adopting) (or Stream Deck 8's [server](stream-deck-server) turned on) and made for that type of deck. Decks of different types can each have a profile with the same name: the one for the deck you named is used, or for the deck last used if you didn't name one. On one type of deck, keep names different.
 
 **page**
 : Anything from [Messages](messages): a name, number, `+1`, `back`, `home` and so on.
+  With Stream Deck 8's [server](stream-deck-server) on, also a folder: `page:Taxi/FPL`.
 
 Keys and names aren't case-sensitive. Names can contain spaces and `:` but not `;`.
 
 ## How Deck Director knows which profile is showing
+
+With Stream Deck 8's [server](stream-deck-server) on, it asks Stream Deck. The rest of this section is for when it's off.
 
 Stream Deck doesn't tell plugins which profile is on a deck. Deck Director finds out from its own keys: when a Set Home Page or Go To Page key comes into view, it knows that profile is showing. If none has appeared since its last switch, it assumes the profile it switched to last. It remembers both across restarts: Stream Deck reopens each deck where it left off, and the first Deck Director key to appear corrects it if something changed. That's why page 1 of each profile you control should have a Set Home Page key.
 

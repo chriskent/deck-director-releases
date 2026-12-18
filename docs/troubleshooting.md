@@ -28,6 +28,14 @@ Before 1.1.2 this was forgotten every time Stream Deck or the PC restarted. Upda
 
 If the settings say the deck is showing a profile that isn't adopted, a Smart Profile or a manual pick has moved it to another profile: [adopt](adopting) that one, or go back to an adopted profile.
 
+## "that needs Stream Deck's HTTP server" or "isn't adopted"
+
+The message names a folder, or a profile that isn't adopted. Turn on Stream Deck 8's [server](stream-deck-server), or adopt the profile. If it says the server is *on but not answering*, restart Stream Deck.
+
+## "Stream Deck accepted the switch but isn't showing the page"
+
+Stream Deck said yes but the deck didn't move. Try the message again; if it keeps happening, restart Stream Deck.
+
 ## A profile shows as unsupported
 
 The adopt tool says *"… is for a 20G…, which Deck Director doesn't support yet"*, or lists the profile as *unsupported*. The profile was made on a deck Deck Director doesn't recognise. Open the [Deck Director Console](console#each-deck), note the deck's model number, and compare it with [Supported decks](decks#model-numbers).
@@ -38,7 +46,7 @@ Before 1.2.3 newer Stream Deck XLs (`20GAT9902`) showed this, and before 1.3.0 t
 
 - The [Deck Director Console](console) shows every deck, what it's showing, and which profiles are adopted.
 - Send `list` to see the profiles and pages Deck Director can switch, and what each deck is showing.
-- The profile must be [adopted](adopting).
+- The profile must be [adopted](adopting), or Stream Deck 8's [server](stream-deck-server) turned on.
 - Put a Set Home Page key on page 1 of each profile, so Deck Director knows which profile is showing.
 - Don't switch to a duplicated copy of an adopted profile: see [Adopting profiles](adopting#dont-duplicate-an-adopted-profile).
 

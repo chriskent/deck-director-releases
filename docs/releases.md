@@ -7,6 +7,14 @@ nav_order: 11
 
 Downloads for every version are on the [Releases page](https://github.com/chriskent/deck-director-releases/releases).
 
+## 1.5.0
+
+- New: with **[Stream Deck 8's HTTP server](stream-deck-server)** turned on (Preferences > AI), Deck Director can switch **any profile without adopting it**, open **folders** (`page:Taxi/FPL`), and see exactly what each deck is showing. It's optional: with it off, or on Stream Deck 7, everything works as before.
+- `page:back` and `page:previous` follow folders and profiles you opened by hand, while the server is on.
+- The Console has a badge showing whether Stream Deck's server is running.
+- The Console and the Go To Page key list the profiles and folders the server adds. **Auto Pages** can follow a profile that isn't adopted.
+- Messages that arrive close together are handled strictly in order.
+
 ## 1.4.1
 
 - Auto Pages has the same look as the Deck Director Console: the same status pills, deck cards, tables, switches and fields.

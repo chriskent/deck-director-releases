@@ -31,6 +31,17 @@ The pill at the top right shows whether Deck Director is answering:
 | Green: **Deck Director 1.3.0.0 · 127.0.0.1:41555 · 2 ms** | Deck Director is running. It shows the version, the address messages go to, and how quickly it replied. |
 | Red | No reply. A message underneath says why; check Stream Deck is running with Deck Director installed. The profile lists still work, read from Stream Deck's own files. |
 
+Below it, a second pill shows Stream Deck 8's own [server](stream-deck-server), which is optional:
+
+| Pill | Meaning |
+|---|---|
+| Green: **Stream Deck server running · port 29001** | Deck Director can switch every profile, adopted or not, and open folders. |
+| Grey: **Stream Deck server off** | Only adopted profiles can be switched. Nothing is wrong. |
+| Grey: **Stream Deck server not used** | Deck Director has been [told to leave it alone](stream-deck-server#leaving-it-alone). |
+| Amber: **Stream Deck server not answering** | It's turned on but not replying. Restart Stream Deck if it stays like this. |
+
+The pill can take up to 15 seconds to change after you turn the server on or off. It's hidden while Deck Director isn't answering.
+
 **Refresh** checks again and reloads the decks and profiles. If a newer Deck Director is available, a banner offers the download.
 
 ## Decks and profiles
@@ -59,6 +70,7 @@ Under each deck are its profiles, with their number of pages and a status:
 | **Adopted · slot 5** | Deck Director can switch this profile. It uses adoption slot 5 of 50. |
 | **Not adopted** | Turn on its switch to let Deck Director switch it. |
 | **Deck Director** | Deck Director's own test profile. It works without adopting. |
+| **Via server** | Not adopted, but Deck Director can switch it because Stream Deck 8's [server](stream-deck-server) is on. |
 | **Other plugin** | The profile belongs to another plugin, so it can't be adopted. |
 
 ### Adopting and releasing

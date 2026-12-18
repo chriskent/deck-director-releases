@@ -16,6 +16,7 @@ Send each message as one UDP datagram, or one line over TCP, to **127.0.0.1:4155
 | `page:AVN` | The page named AVN (case doesn't matter) |
 | `page:2` | The second page |
 | `page:+1` / `page:-1` | The next / previous page, wrapping round. Any step works: `page:+2` |
+| `page:Taxi/FPL` | The folder FPL inside the folder Taxi (needs Stream Deck 8's [server](stream-deck-server)) |
 | `page:first` / `page:last` | The first / last page |
 | `page:back` | Back along the breadcrumb |
 | `page:previous` | Back along the exact history |
