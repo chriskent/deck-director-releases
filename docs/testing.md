@@ -15,7 +15,7 @@ Start menu › Deck Director › **Deck Director Console** is the easiest way to
 
 Start menu › Deck Director › **Send a test message** (also in the download as `Send a test message.cmd`). Type a message and press Enter; the reply appears underneath. Start with `ping`, then `list`, then `page:+1`. An empty line finishes.
 
-`list` groups everything by deck: what each deck is showing, the profiles Deck Director can switch, and the profiles not adopted yet.
+`list` groups everything by deck: what each deck is showing, the adopted profiles, and the profiles not adopted yet. With Stream Deck 8's [server](stream-deck-server) on, Deck Director can switch those too.
 
 ## From PowerShell
 

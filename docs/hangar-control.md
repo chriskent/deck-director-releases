@@ -29,8 +29,9 @@ Give a Stream Deck key Hangar Control's **send network message** action:
 | Back | `page:back` (the breadcrumb: usually what you want) |
 | Previous | `page:previous` (retraces every step, side trips included) |
 | Home | `page:home` |
+| A folder | `page:Taxi`, or `page:Taxi/FPL` for FPL inside Taxi (needs Stream Deck 8's [server](stream-deck-server)) |
 
-The profile must be [adopted](adopting), with a Set Home Page key on page 1. Then the payloads above work as they are. To reach a different profile, name it:
+The profile must be [adopted](adopting), or Stream Deck 8's [server](stream-deck-server) turned on. Put a Set Home Page key on page 1. Then the payloads above work as they are. To reach a different profile, name it:
 
 ```
 profile:C172 AP Panel; page:2

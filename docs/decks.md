@@ -5,7 +5,7 @@ nav_order: 4
 
 # Supported decks
 
-Deck Director works on the Stream Deck models below, including the Virtual Stream Deck and Stream Deck Mobile. You can adopt up to 50 profiles, shared across all your decks in any mix.
+Deck Director works on the Stream Deck models below, including the Virtual Stream Deck and Stream Deck Mobile. You can adopt up to 50 profiles, shared across all your decks in any mix. With Stream Deck 8's [server](stream-deck-server) on, Deck Director can also switch the ones you haven't adopted.
 
 ![Every supported deck](assets/thumbnail.png)
 

@@ -22,6 +22,9 @@ It works on the Stream Deck + XL, XL, +, 15-key Stream Deck, Neo and Mini, and o
 
 ## 2. Adopt your profile
 
+{: .note }
+On **Stream Deck 8** you can skip this step: turn on its HTTP server, and Deck Director can switch your profiles without adopting them. See [Without adopting](stream-deck-server).
+
 Stream Deck only lets a plugin switch profiles it owns. To let Deck Director switch one of yours:
 
 1. Open Start menu › Deck Director › **Deck Director Console**.
@@ -34,7 +37,7 @@ You can also adopt from the deck itself, with the **Adopt Profile** key. See [Ad
 
 ## 3. Add a Set Home Page key
 
-Drag **Set Home Page** onto the top-left key (R1C1) of page 1. That page becomes the profile's home, and while it's showing it tells Deck Director which profile is on the deck.
+Drag **Set Home Page** onto the top-left key (R1C1) of page 1. That page becomes the profile's home, and while it's showing it tells Deck Director which profile is on the deck. (With Stream Deck 8's [server](stream-deck-server) on, Deck Director can see that for itself, but `page:home` still comes here.)
 
 ## 4. Send a message
 

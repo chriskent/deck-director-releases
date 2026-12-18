@@ -5,6 +5,9 @@ nav_order: 7
 
 # Adopting profiles
 
+{: .note }
+On **Stream Deck 8** adopting is optional: with its HTTP server on, Deck Director can switch any profile. Adopted profiles still switch faster, and work with the server off. See [Without adopting](stream-deck-server).
+
 Stream Deck only lets a plugin switch profiles that belong to it. Adopting marks one of **your** profiles as Deck Director's, so it can switch its pages.
 
 There are three ways to adopt a profile. They all make the same change, so use whichever suits you:
@@ -22,7 +25,7 @@ Two fields are added to the profile's settings file. Nothing else changes: your 
 Stream Deck must be closed while the file is changed, so adopting or releasing **closes and reopens Stream Deck** by itself. A backup of each changed file goes to `%LOCALAPPDATA%\DeckDirector\backups`.
 
 {: .note }
-Adoption relies on undocumented Stream Deck behaviour. It's been tested on Stream Deck 7.5.
+Adoption relies on undocumented Stream Deck behaviour. It's been tested on Stream Deck 7.5, and adopted profiles go on switching on Stream Deck 8.0.
 
 ## With the Deck Director Console (easiest)
 
@@ -34,7 +37,7 @@ Adoption relies on undocumented Stream Deck behaviour. It's been tested on Strea
 
 Turn the switch off to release the profile.
 
-The Console also shows how many of the 50 slots are in use, what each deck is showing, and which profiles belong to another plugin. Once a profile is adopted, its **message builder** writes and tests the messages that switch it. See [Deck Director Console](console).
+The Console also shows how many of the 50 slots are in use, what each deck is showing, and which profiles belong to another plugin. Its **message builder** writes and tests the messages that switch it. See [Deck Director Console](console).
 
 ## With the Adopt Profile key
 
@@ -76,7 +79,7 @@ The older, text-only tool. The Console does the same and shows more, but this st
 
 ## Limits
 
-Up to **50 profiles** can be adopted at once, shared across all your decks: any mix of the [supported decks](decks). The Console, the Adopt Profile key and the adopt tool all show how many are in use. Releasing a profile frees its slot for another.
+Up to **50 profiles** can be adopted at once, shared across all your decks: any mix of the [supported decks](decks). The Console, the Adopt Profile key and the adopt tool all show how many are in use. Releasing a profile frees its slot for another. Profiles switched through Stream Deck 8's [server](stream-deck-server) don't use a slot, so they don't count.
 
 ## Don't duplicate an adopted profile
 

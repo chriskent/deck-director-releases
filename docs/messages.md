@@ -62,5 +62,6 @@ The same fields work as JSON:
 
 ```
 ok AVN (page 3 of 4) on Stream Deck + XL [stack: MAIN / AVN]
+ok Taxi/FPL (folder) on Stream Deck + XL [stack: MAIN / Taxi / FPL]
 error unknown page "AVX" (pages: 1:MAIN, 2:FPL, 3:AVN, 4:VIEWS)
 ```

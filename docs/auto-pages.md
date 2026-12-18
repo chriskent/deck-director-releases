@@ -11,7 +11,7 @@ Deck Director Auto Pages follows your flight in Microsoft Flight Simulator and s
 
 ## Setting it up
 
-1. **Adopt the profile** you fly with (see [Adopting profiles](adopting.md)), or turn on Stream Deck 8's [server](stream-deck-server.md).
+1. **Adopt the profile** you fly with (see [Adopting profiles](adopting.md)), or turn on Stream Deck 8's [server](stream-deck-server.md) (Deck Director 1.5.0 or later).
 2. **Name its pages after the stages:** `Startup`, `Taxi`, `Takeoff`, `Cruise`, `Approach`, `Landing` and `Shutdown`. Case and spaces don't matter. You don't need all seven, and other pages (for example `Main` or `Radios`) are left alone. If your pages have other names, you can match them up in the settings instead.
 3. **Start Auto Pages** from the Start menu: **Deck Director → Deck Director Auto Pages**. A small window opens minimised (keep it open while you fly) and its page opens in your browser.
 4. **Turn AUTO on**, on the page or with a Hangar Control key (see below).

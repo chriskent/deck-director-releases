@@ -9,6 +9,7 @@ The Deck Director Console is the easiest way to set up and check Deck Director. 
 
 - see every deck, what it's showing and its profiles,
 - adopt or release a profile with one switch,
+- see whether Stream Deck 8's [server](stream-deck-server) is running, and which profiles it adds,
 - build the exact message for a page, try it on the deck, and copy it into Hangar Control or a script.
 
 {: .note }
@@ -22,13 +23,13 @@ The Console stops by itself 10 minutes after you close the page. Open it again f
 
 ## Status
 
-![The Console's status pill: Deck Director's version, address and reply time](assets/console-status.png)
+![The Console's status pills: Deck Director's version, address and reply time, and Stream Deck's server running on port 29001](assets/console-status.png)
 
 The pill at the top right shows whether Deck Director is answering:
 
 | Pill | Meaning |
 |---|---|
-| Green: **Deck Director 1.3.0.0 · 127.0.0.1:41555 · 2 ms** | Deck Director is running. It shows the version, the address messages go to, and how quickly it replied. |
+| Green: **Deck Director 1.5.0.0 · 127.0.0.1:41555 · 2 ms** | Deck Director is running. It shows the version, the address messages go to, and how quickly it replied. |
 | Red | No reply. A message underneath says why; check Stream Deck is running with Deck Director installed. The profile lists still work, read from Stream Deck's own files. |
 
 Below it, a second pill shows Stream Deck 8's own [server](stream-deck-server), which is optional:
@@ -46,9 +47,9 @@ The pill can take up to 15 seconds to change after you turn the server on or off
 
 ## Decks and profiles
 
-![Decks and profiles: each deck with its model number and what it's showing, and its profiles with Adopted switches](assets/console-decks.png)
+![Decks and profiles: each deck with its model number and what it's showing, and its profiles with Adopted switches; one is marked Via server](assets/console-decks.png)
 
-Every deck Stream Deck knows is listed, connected or not. The line above them counts the **50 adoption slots**, shared by all your decks.
+Every deck Stream Deck knows is listed, connected or not. The line above them counts the **50 adoption slots**, shared by all your decks. The next line says whether Stream Deck 8's [server](stream-deck-server) is on, and so which profiles can be switched.
 
 ### Each deck
 
@@ -103,7 +104,7 @@ Case doesn't matter. Each deck keeps its own filter, remembered in your browser.
 The builder writes a message for you, so you don't have to remember the [message format](messages).
 
 1. **Device:** the deck to switch.
-2. **Profile:** the profile to switch to. Its pages fill the Page list.
+2. **Profile:** the profile to switch to. Its pages fill the Page list. Adopted profiles are offered, and with Stream Deck 8's server on, the deck's others too.
 3. **Action:** what to do, such as **Go to page (by name)**, **Next page**, **Back**, **Previous** or **Home**. **ping**, **list** and **help** are there too.
 4. **Page** (or a number, for actions that need one).
 
@@ -112,6 +113,12 @@ The **Message** box shows the result, such as `device:Stream Deck + XL; profile:
 - **Copy** puts it on the clipboard.
 - **UDP** / **TCP** chooses how to send it. Deck Director answers either; use whichever your app sends.
 - **Send** tries it on your deck now. Deck Director's reply appears underneath, starting `ok` or `error`, with a log of each message you've sent below.
+
+### Opening a folder
+
+![A message that opens the folder FPL inside the folder Taxi, and Deck Director's reply](assets/console-folder.png)
+
+With Stream Deck 8's [server](stream-deck-server) on, choose **Type a name…** in the Page list and type the folder's name, such as `Taxi`, or `Taxi/FPL` for a folder inside a folder.
 
 ### Leaving the device or profile out
 

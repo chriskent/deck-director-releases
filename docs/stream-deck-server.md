@@ -15,7 +15,20 @@ It's optional. With it off, or on Stream Deck 7, Deck Director works as it alway
 
 ## Turning it on
 
-In Stream Deck, open **Preferences > AI** and turn on the **HTTP server**. Deck Director notices within a few seconds. The [Console](console) says whether it's on, and shows **Via server** beside each profile it can now switch.
+You need **Stream Deck 8** or later and **Deck Director 1.5.0** or later.
+
+1. In Stream Deck, open **Preferences** and choose the **AI** tab.
+2. Under **Server**, turn on **HTTP server**. Leave the port as it is. You don't need to connect any of the AI apps, or turn on MCP Deck.
+
+   ![Stream Deck's Preferences, AI tab, with HTTP server turned on](assets/stream-deck-http-server.png)
+
+3. Open the [Deck Director Console](console). Within about 15 seconds its second badge says **Stream Deck server running**:
+
+   ![The Console's badges: Deck Director answering, and Stream Deck server running on port 29001](assets/console-status.png)
+
+Each profile that isn't adopted now shows **Via server**, and can be switched:
+
+![A deck in the Console: two adopted profiles, and one that isn't adopted, marked Via server](assets/console-deck.png)
 
 Deck Director only reads this setting. It never turns the server on or off.
 
@@ -32,11 +45,24 @@ Use the folder key's title as the page:
 | `profile:My C172; page:Taxi/FPL` | The folder FPL inside Taxi |
 | `page:FPL` | FPL inside the folder showing now, when several folders have one |
 
+The Console's [message builder](console#opening-a-folder) can write and try these for you:
+
+![A message that opens the folder FPL inside the folder Taxi, and Deck Director's reply](assets/console-folder.png)
+
 A page with the same name comes first. An arrow or other symbol at the end of a title (`FPL ▸`) can be left out. `page:back` and `page:previous` work across folders and profiles.
 
 ## Should I still adopt?
 
-Adopting is still worthwhile for the profiles you switch most. It's quicker, and it works with the server off. Adopted profiles are always switched the usual way, even when the server is on; only their folders need the server.
+| | Adopted | Via the server |
+|---|---|---|
+| Stream Deck version | 7.1 or later | 8 or later, with the server on |
+| Setting up | A switch per profile; Stream Deck restarts | One switch in Stream Deck, for every profile |
+| How many | Up to 50 | Any number |
+| Profiles belonging to other plugins | No | Yes |
+| Folders | No | Yes, in adopted profiles too |
+| Speed, measured on a Stream Deck + XL | About 0.03 seconds | About 0.1 to 0.15 seconds |
+
+You can use both. Adopting is still worthwhile for the profiles you switch most: it's quicker, and it works with the server off. Adopted profiles are always switched the usual way, even when the server is on; only their folders need the server.
 
 ## Leaving it alone
 
